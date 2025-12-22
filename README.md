@@ -35,6 +35,7 @@ git clone https://github.com/matheuskbraga/steering-wheel.git
 cd seu-repo
 
 pip install -r requirements.txt
+```
 
 ---
 
@@ -45,4 +46,5 @@ pip install -r requirements.txt
 
 ```bash
 python game_controller.py
+
 
