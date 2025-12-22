@@ -1,4 +1,4 @@
-# 🖐️ Controle de Volante Invisível com OpenCV + MediaPipe
+# 🏎️ Controle de Volante Invisível com OpenCV + MediaPipe
 
 Este projeto implementa um sistema de **controle por gestos das mãos** para pilotar veículos no jogo **GTA San Andreas** (ou qualquer outro jogo que utilize as teclas `W`, `S`, `A`, `D`).  
 A ideia é simular um **volante invisível**: os movimentos das mãos são capturados pela webcam, processados com **MediaPipe** e **OpenCV**, e convertidos em comandos de teclado.
@@ -48,6 +48,7 @@ pip install -r requirements.txt
 python game_controller.py
 ```
 
-Pressione ESC para encerrar o programa.
+- Pressione ESC para encerrar o programa.
+
 
 
