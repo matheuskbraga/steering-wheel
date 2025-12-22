@@ -31,7 +31,8 @@ A ideia é simular um **volante invisível**: os movimentos das mãos são captu
 Clone o repositório e instale as dependências:
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repo.git
+git clone https://github.com/matheuskbraga/steering-wheel.git
 cd seu-repo
 
 pip install -r requirements.txt
+
