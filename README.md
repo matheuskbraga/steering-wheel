@@ -36,3 +36,13 @@ cd seu-repo
 
 pip install -r requirements.txt
 
+---
+
+## ▶️ Como usar
+
+- Conecte uma **webcam** ao computador.  
+- Execute o script principal:
+
+```bash
+python game_controller.py
+
