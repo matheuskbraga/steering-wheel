@@ -46,5 +46,8 @@ pip install -r requirements.txt
 
 ```bash
 python game_controller.py
+```
+
+Pressione ESC para encerrar o programa.
 
 
